@@ -159,19 +159,22 @@ The uploaded audio undergoes the following preprocessing steps:
 
 ### Female Voice Detection
 
-> ![alt text](female_output.png)
+<img width="1638" height="793" alt="female_output" src="https://github.com/user-attachments/assets/8ab1f6e8-9b81-4704-b83e-2e565f834c30" />
+
 
 ---
 
 ### Male Voice Prediction
 
-> ![alt text](male_output.png)
+<img width="1627" height="775" alt="male_output" src="https://github.com/user-attachments/assets/4eb029e5-c341-4b5a-89fc-9c22d7781b85" />
+
 
 ---
 
 ### Senior Citizen Emotion Detection
 
-> ![alt text](senior_output.png)
+<img width="1632" height="786" alt="senior_output" src="https://github.com/user-attachments/assets/a842f2e5-a379-442a-abdf-482f0f2f435d" />
+
 
 ---
 
