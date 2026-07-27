@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual Environment
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset folders
+Common_Voice_Dataset/
+Ravdess_dataset/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

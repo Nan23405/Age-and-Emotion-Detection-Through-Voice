@@ -1,0 +1,6 @@
+tensorflow
+gradio
+librosa
+numpy
+scikit-learn
+pandas
